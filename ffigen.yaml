@@ -1,0 +1,21 @@
+# Run with `dart run ffigen --config ffigen.yaml`.
+name: dart_cpp_bridge
+description: |
+  Bindings for `dart_cpp_bridge`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: "lib/dart_cpp_bridge_bindings_generated.dart"
+headers:
+  entry-points:
+    - "lib/cpp_src/universal_bridge.h"
+  include-directives:
+    - "lib/cpp_src/universal_bridge.h"
+ffi-native:
+comments:
+  style: any
+  length: full
+
+ignore-source-errors: true
+# compiler-opts:
+#   # ကိုယ့် project ရဲ့ include directory လမ်းကြောင်းပေးတာ
+#   - "-I/home/thancoder/projects/dart_ffi_projects/native_webapp/native_webapp/include"
